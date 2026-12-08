@@ -648,7 +648,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "diskcache" },
     { name = "ops", version = "2.23.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
-    { name = "ops", version = "3.10.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
+    { name = "ops", version = "3.10.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
     { name = "pydantic" },
     { name = "pyyaml" },
     { name = "tenacity", version = "9.0.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.9'" },
@@ -1629,7 +1629,7 @@ tracing = [
 
 [[package]]
 name = "ops"
-version = "3.10.0"
+version = "3.10.1"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -1642,14 +1642,14 @@ dependencies = [
     { name = "pyyaml" },
     { name = "websocket-client", version = "1.9.2", source = { registry = "https://pypi.org/simple" } },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5f/00/20efda08eae1900457e841054b5ae663b3ae858c700d0f3493244ccc97ce/ops-3.10.0.tar.gz", hash = "sha256:f7cc8fc426bab5c76b29589c3385936f2d37b8701ab7ae65dd47b0f31fa54364", size = 436231, upload-time = "2026-11-20T05:52:52.8Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/d1/162c2ae983930c3265d5b71b29d1b52bd1e88f71fde1838147ebbf24937e/ops-3.10.1.tar.gz", hash = "sha256:47b115808a07b947c7c371fab5dd2d0f55b173a294c66130a550925e9c36b93b", size = 445577, upload-time = "2026-12-04T04:20:47.169Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/78/b9/4a3abd0f12873f32d15a9202d555a19062877aa96f50ab81eab9070ec8c4/ops-3.10.0-py3-none-any.whl", hash = "sha256:4bc09721235c9ef3a1a4e258e67dc6129e0ed633236dbcfa63fb8470aaaa999c", size = 225157, upload-time = "2026-11-20T05:52:49.375Z" },
+    { url = "https://files.pythonhosted.org/packages/70/2c/4e8502e7c65a2c6e61110026be2baf7bf20eb2ef4c05d84570c357a9e6d2/ops-3.10.1-py3-none-any.whl", hash = "sha256:0897469b92555ca5aae479559e125fe2dea78c2b091e0c05e2341c7875695ac9", size = 229290, upload-time = "2026-12-04T04:20:43.35Z" },
 ]
 
 [package.optional-dependencies]
 tracing = [
-    { name = "ops-tracing", version = "3.10.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "ops-tracing", version = "3.10.1", source = { registry = "https://pypi.org/simple" } },
 ]
 
 [[package]]
@@ -1671,7 +1671,7 @@ wheels = [
 
 [[package]]
 name = "ops-tracing"
-version = "3.10.0"
+version = "3.10.1"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -1682,12 +1682,12 @@ resolution-markers = [
 dependencies = [
     { name = "opentelemetry-api", version = "1.46.1", source = { registry = "https://pypi.org/simple" } },
     { name = "opentelemetry-sdk", version = "1.46.1", source = { registry = "https://pypi.org/simple" } },
-    { name = "ops", version = "3.10.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "ops", version = "3.10.1", source = { registry = "https://pypi.org/simple" } },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d5/e2/10f0a92e9206ccfe413769840a09e32e15065efd4d1299715a77e311e8f2/ops_tracing-3.10.0.tar.gz", hash = "sha256:77d9824244c5e585072d1dbbdcf24ba2f2bcda1e6233064a0c935943018c094a", size = 34699, upload-time = "2026-11-20T05:52:54.728Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e1/c5/0d892911e8127ebc59dab38fd960a3eb413aba9c3d590c4e0a8af444c546/ops_tracing-3.10.1.tar.gz", hash = "sha256:30fec50eeededdc8fdb0b2d9fdc88a0d4e39e43bc46a3dd1f7e909ba7c44744f", size = 34700, upload-time = "2026-12-04T04:20:49.723Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e3/32/73fb8b836a867ea843d8622bc2682f717d843b117bbd3dca535c6506e100/ops_tracing-3.10.0-py3-none-any.whl", hash = "sha256:4ca35dff0e57b8e7b7c75cbd525a04e4d4d377b621af3d0a06520a20a547453d", size = 33476, upload-time = "2026-11-20T05:52:51.671Z" },
+    { url = "https://files.pythonhosted.org/packages/94/e3/31936a740c5f39deb7f3b68609022a7c448478ec749e2d409e8c5080b2a5/ops_tracing-3.10.1-py3-none-any.whl", hash = "sha256:ef9380b72b771fe7eaaa419d9a414caab93ea5daeb8ef0907aa66543dbacea6c", size = 33477, upload-time = "2026-12-04T04:20:45.919Z" },
 ]
 
 [[package]]
@@ -1753,7 +1753,7 @@ source = { virtual = "." }
 charm = [
     { name = "jinja2" },
     { name = "ops", version = "2.23.6", source = { registry = "https://pypi.org/simple" }, extra = ["tracing"], marker = "python_full_version < '3.9'" },
-    { name = "ops", version = "3.10.0", source = { registry = "https://pypi.org/simple" }, extra = ["tracing"], marker = "python_full_version >= '3.10'" },
+    { name = "ops", version = "3.10.1", source = { registry = "https://pypi.org/simple" }, extra = ["tracing"], marker = "python_full_version >= '3.10'" },
     { name = "postgresql-charms-single-kernel" },
     { name = "psycopg", version = "3.2.13", source = { registry = "https://pypi.org/simple" }, extra = ["c"], marker = "python_full_version < '3.9'" },
     { name = "psycopg", version = "3.3.9", source = { registry = "https://pypi.org/simple" }, extra = ["c"], marker = "python_full_version >= '3.10'" },
@@ -1787,7 +1787,7 @@ libs = [
     { name = "jsonschema", version = "4.23.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
     { name = "jsonschema", version = "4.26.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
     { name = "ops", version = "2.23.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
-    { name = "ops", version = "3.10.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
+    { name = "ops", version = "3.10.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
     { name = "poetry-core", version = "1.9.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
     { name = "poetry-core", version = "2.5.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
     { name = "pydantic" },
@@ -1813,7 +1813,7 @@ unit = ">=3.12"
 charm = [
     { name = "jinja2", specifier = "==3.1.6" },
     { name = "ops", extras = ["tracing"], marker = "python_full_version == '3.8.*'" },
-    { name = "ops", extras = ["tracing"], marker = "python_full_version >= '3.10'", specifier = "==3.10.0" },
+    { name = "ops", extras = ["tracing"], marker = "python_full_version >= '3.10'", specifier = "==3.10.1" },
     { name = "postgresql-charms-single-kernel", specifier = "==16.3.30" },
     { name = "psycopg", extras = ["c"], marker = "python_full_version == '3.8.*'" },
     { name = "psycopg", extras = ["c"], marker = "python_full_version >= '3.10'", specifier = "==3.3.9" },
