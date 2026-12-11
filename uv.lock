@@ -1814,7 +1814,7 @@ charm = [
     { name = "jinja2", specifier = "==3.1.6" },
     { name = "ops", extras = ["tracing"], marker = "python_full_version == '3.8.*'" },
     { name = "ops", extras = ["tracing"], marker = "python_full_version >= '3.10'", specifier = "==3.10.1" },
-    { name = "postgresql-charms-single-kernel", specifier = "==16.3.32" },
+    { name = "postgresql-charms-single-kernel", specifier = "==16.3.33" },
     { name = "psycopg", extras = ["c"], marker = "python_full_version == '3.8.*'" },
     { name = "psycopg", extras = ["c"], marker = "python_full_version >= '3.10'", specifier = "==3.3.9" },
     { name = "psycopg2", marker = "python_full_version == '3.8.*'" },
@@ -1902,16 +1902,16 @@ wheels = [
 
 [[package]]
 name = "postgresql-charms-single-kernel"
-version = "16.3.32"
+version = "16.3.33"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tenacity", version = "9.0.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.9'" },
     { name = "tenacity", version = "9.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.9.*'" },
     { name = "tenacity", version = "9.2.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/8a/3cd63005501103f605aa0246cf8a62be6f36aa1a0cae864a66fc5aa95ef4/postgresql_charms_single_kernel-16.3.32.tar.gz", hash = "sha256:d17ab4b1cf74534e1a38d94197bcd8c2a646d94cdd9a984c6878f0ff9d165f26", size = 432463, upload-time = "2026-12-09T13:28:25.504Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/cd/3b22d0c8f2e32c4e142a58124fccee533900043ce280bd7b28d687372839/postgresql_charms_single_kernel-16.3.33.tar.gz", hash = "sha256:13591ede43464cda24b364ea8bafe9d8414faafc269249f98a6800b5a2793705", size = 433838, upload-time = "2026-12-10T21:17:28.687Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a0/24/985a99748f4ada3deab746650c1e53582ceca203105bf3d98d22de524ce9/postgresql_charms_single_kernel-16.3.32-py3-none-any.whl", hash = "sha256:95a43c929b4f64a2a99052e9db6525f1c2bba11a033c3530505ef4f2ec8900c5", size = 488029, upload-time = "2026-12-09T13:28:23.984Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/7c/d81633948a83e0bf77926113e8099b0b914439d1c571d1dd23e57b305a85/postgresql_charms_single_kernel-16.3.33-py3-none-any.whl", hash = "sha256:1b072ff9cf839218cc73e622d757c976a66683ee5c87eb87454a04c2cc385f5e", size = 489427, upload-time = "2026-12-10T21:17:27.039Z" },
 ]
 
 [[package]]
